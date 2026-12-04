@@ -1,0 +1,20 @@
+
+:root {
+  /* Backgrounds */
+  --color-background: #111714;
+  --color-surface: #19221c;
+
+  /* Text */
+  --color-text: #f1f5f2;
+  --color-muted: #b8c4bc;
+
+  /* Accent */
+  --color-accent: #9bc5a5;
+  --color-accent-hover: #b5d8bd;
+
+  /* Borders */
+  --color-border: #29332c;
+
+  /* Layout */
+  --container-width: 1200px;
+}
