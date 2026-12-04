@@ -1,75 +1,65 @@
-# React + TypeScript + Vite
+# Josh Toloza
+### Software Engineer | Full-Stack Development | Systems Integration
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+I'm a software engineer with a background in enterprise application development, systems integration, and full-stack engineering. I graduated with a B.S. in Computer Science from Oregon State University in March 2026 and bring over three years of professional experience building and maintaining production systems in an enterprise environment.
 
-Currently, two official plugins are available:
+My work focuses on solving operational problems through software: developing internal applications, integrating APIs, automating business workflows, and building tools that make complex processes more efficient.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I enjoy working across the stack, understanding how systems communicate, and turning real-world requirements into practical technical solutions.
 
-## React Compiler
+## Professional Experience
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Application Development & Systems Integration**
 
-## Expanding the ESLint configuration
+I've worked on enterprise systems supporting security operations, workforce management, and operational workflows.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Some of my work includes:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **Application Development:** Built custom JavaScript applications using Quickbase Code Pages, REST APIs, and MVC patterns.
+- **Systems Integration:** Connected enterprise platforms through REST APIs, JSON, XML, and automation workflows.
+- **Workflow Automation:** Developed approval processes, automated notifications, and integrations between business applications.
+- **Data & Reporting:** Built relational data structures, operational dashboards, and reporting tools to improve visibility across teams.
+- **Process Improvement:** Developed a badge issuance and return application that reduced a multi-step process from approximately five minutes to under 30 seconds.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Technical Skills
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+**Languages:** JavaScript,Typescript, Python, Java, SQL, HTML, CSS
 
-```
+**Frameworks & Libraries:** React, Node.js, Express, Flask
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+**Development:** REST APIs, MVC, Git, Postman, JSON, XML
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+**Platforms & Tools:** Quickbase, Workato, GitHub, VS Code
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Selected Projects
 
-```
+**Badge Issuance & Return System**
+- Developed an application integrating HID badge scanning with employee validation and REST API operations.
+- Reduced manual badge processing time by over 90%.
+
+**Travel Information & Itinerary Application**
+- Built as an academic full-stack project using React and Python Flask.
+- Integrated an LLM-powered workflow with map-based travel planning.
+
+**Restricted Access Approval System**
+- Developed an enterprise approval workflow with automated notifications and interactive approval actions.
+- Integrated Quickbase and Slack to streamline access request processing.
+
+## Education
+
+**Oregon State University**  
+B.S. Computer Science — March 2026
+
+**San José State University**  
+B.S. Kinesiology — December 2016
+
+## Current Focus
+
+I'm continuing to develop my skills in full-stack engineering, backend development, API architecture, and systems engineering.
+
+I'm particularly interested in building reliable software, understanding complex technical environments, and developing solutions that bridge applications, infrastructure, and business operations.
+
+## Connect
+
+- GitHub: https://github.com/jdtoloza
+- Email: Josh.Toloza@gmail.com
