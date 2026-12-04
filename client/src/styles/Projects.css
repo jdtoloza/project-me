@@ -1,0 +1,188 @@
+
+/* Project Layout */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  width: 100%;
+  margin-top: 32px;
+}
+
+/* Project Card */
+
+.projects-grid .project-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 28px;
+  width: 100%;
+  min-height: 0;
+  height: auto;
+  box-sizing: border-box;
+  padding: 36px;
+  background: #171c18;
+  border: 1px solid #2a332c;
+  border-radius: 16px;
+  text-align: left;
+  transition: border-color 0.2s ease;
+}
+
+.project-card:hover {
+  border-color: #526b55;
+}
+
+/* Project Header */
+
+.project-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.project-card .project-number {
+  color: #83d990;
+  font-family: monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.project-card h3 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.25;
+  color: #f0f3f0;
+  margin: 0;
+}
+
+.project-card .project-description {
+  color: #a0aba2;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Project Impact */
+
+.project-card .project-impact {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 24px;
+  margin: 0;
+  background: #1d2a20;
+  border: 1px solid #304635;
+  border-radius: 10px;
+}
+
+.project-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.metric-value {
+  color: #83d990;
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 1.1;
+}
+
+.metric-label {
+  color: #a0aba2;
+  font-size: 0.8rem;
+}
+
+.project-card .impact-description {
+  color: #d2ded4;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Engineering Contributions */
+
+.project-contributions {
+  margin: 0;
+}
+
+.project-contributions h4 {
+  color: #83d990;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 0 0 24px;
+}
+
+.contributions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.contribution-item {
+  padding-left: 16px;
+  border-left: 2px solid #344b38;
+}
+
+.contribution-item h5 {
+  color: #e4ebe5;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.project-card .contribution-item p {
+  color: #a0aba2;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Technology Stack */
+
+.project-card .project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 24px;
+  margin: 0;
+  border-top: 1px solid #2a332c;
+}
+
+.project-tags span {
+  padding: 6px 12px;
+  background: #222e24;
+  border: 1px solid #304635;
+  border-radius: 6px;
+  color: #83d990;
+  font-family: monospace;
+  font-size: 0.75rem;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 768px) {
+  .projects-grid .project-card {
+    padding: 24px;
+    gap: 24px;
+  }
+
+  .contributions-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .project-card .project-impact {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}

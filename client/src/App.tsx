@@ -2,6 +2,9 @@
 import './App.css'
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import Projects from "./components/Projects";
+import About from "./components/About";
+import Skills from "./components/Skills";
 
 
 const projects = [
@@ -35,76 +38,13 @@ function App() {
       <>
       <Navbar/>
       <Hero />
+      <About />
+      <Skills />
+      <Projects />
+
       </>
 
-      <section id="about" className="section">
-        <p className="section-label">01 / ABOUT ME</p>
-        <h2>A little about me.</h2>
-
-        <div className="about-content">
-          <p>
-            I'm a software developer with professional experience
-            building enterprise applications, automating business
-            processes, and integrating complex systems.
-          </p>
-
-          <p>
-            My background combines hands-on application development
-            with a Bachelor of Science in Computer Science from
-            Oregon State University. I enjoy understanding how
-            systems work, solving technical problems, and building
-            practical software that makes people's lives easier.
-          </p>
-        </div>
-      </section>
-
-      <section id="skills" className="section">
-        <p className="section-label">02 / TECHNICAL SKILLS</p>
-        <h2>My technical toolkit.</h2>
-
-        <div className="skills-grid">
-          <div className="skill-group">
-            <h3>Languages</h3>
-            <p>JavaScript &middot; Typescript &middot; Python &middot; Java &middot; SQL &middot; HTML &middot; CSS</p>
-          </div>
-
-          <div className="skill-group">
-            <h3>Frameworks</h3>
-            <p>React &middot; Flask &middot; Node.js &middot; Express &middot; Bootstrap</p>
-          </div>
-
-          <div className="skill-group">
-            <h3>Development</h3>
-            <p>REST APIs &middot; MVC &middot; Git &middot; Postman &middot; JSON &middot; XML</p>
-          </div>
-
-          <div className="skill-group">
-            <h3>Platforms & Tools</h3>
-            <p>Quickbase &middot; Workato &middot; GitHub &middot; VS Code</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects" className="section">
-        <p className="section-label">03 / SELECTED WORK</p>
-        <h2>Things I've built.</h2>
-
-        <div className="projects-grid">
-          {projects.map((project) => (
-            <article className="project-card" key={project.number}>
-              <div className="project-number">{project.number}</div>
-              <h3>{project.title}</h3>
-              <p>{project.description}</p>
-
-              <div className="project-tags">
-                {project.technologies.map((tech) => (
-                  <span key={tech}>{tech}</span>
-                ))}
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
+      
 
       <section id="experience" className="section">
         <p className="section-label">04 / EXPERIENCE & EDUCATION</p>
@@ -147,10 +87,7 @@ function App() {
       <footer id="contact">
         <p className="section-label">05 / GET IN TOUCH</p>
         <h2>Have a project in mind?</h2>
-        <p>
-          I'm always interested in connecting with developers,
-          exploring opportunities, and solving interesting problems.
-        </p>
+      
 
         <a
           href="mailto:Josh.Toloza@gmail.com"
