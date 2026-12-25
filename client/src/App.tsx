@@ -6,31 +6,6 @@ import Projects from "./components/Projects";
 import About from "./components/About";
 import Skills from "./components/Skills";
 
-
-const projects = [
-  {
-    number: '01',
-    title: 'Badge Issuance & Return System',
-    description:
-      'Developed a custom application integrating HID badge scanning with employee validation and REST API operations. Reduced a five-minute workflow to under 30 seconds.',
-    technologies: ['JavaScript', 'REST APIs', 'MVC', 'Quickbase'],
-  },
-  {
-    number: '02',
-    title: 'Travel Information & Itinerary App',
-    description:
-      'Collaborated on an LLM-powered travel application featuring an interactive React frontend, Python Flask backend, and map-based travel planning.',
-    technologies: ['React', 'Python', 'Flask', 'Leaflet'],
-  },
-  {
-    number: '03',
-    title: 'Restricted Access Approval System',
-    description:
-      'Designed an enterprise application for managing restricted-area access requests, approval workflows, and automated notifications.',
-    technologies: ['JavaScript', 'Quickbase', 'Slack API', 'Automation'],
-  },
-]
-
 function App() {
   return (
     
