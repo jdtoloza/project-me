@@ -33,9 +33,9 @@ function About() {
     return (
         <section id="about" className="section">
 
-            <p className="section-label">01 / ABOUT ME</p>
+            {/* <p className="section-label">01 / ABOUT ME</p> */}
 
-            <h2>A little about me.</h2>
+            <h2 className="about-title">About Me</h2>
 
             <div className="about-content">
 
@@ -44,22 +44,22 @@ function About() {
                 <div className="about-description">
 
                     <p>
-                        I'm a software developer with professional experience architecting and delivering enterprise applications, integrating complex systems, and automating business processes.
+                        Since 2023, I've been independently designing and developing enterprise applications, integrating systems, and automating business processes that support global operations.
                     </p>
 
                     <p>
-                        My experience spans the entire software development lifecycle — from translating business requirements into technical solutions and designing relational data models to developing user interfaces, integrating APIs, and deploying solutions in enterprise environments.
+                        My work spans the entire development lifecycle — from gathering requirements and designing relational data models to developing user interfaces, implementing application logic, integrating APIs, and maintaining solutions in production. I work directly with stakeholders and end users, translating operational needs into practical technical solutions.
                     </p>
 
                     <p>
-                        I'm particularly interested in understanding how systems work, improving how they interact, and engineering practical, maintainable solutions that reduce complexity and deliver meaningful results.
+                        I enjoy understanding how systems work and interact, exploring the full potential of technology, and engineering solutions that simplify complex processes and improve the user experience.
                     </p>
 
                     <div className="about-details">
 
                         <div className="about-detail">
                             <MapPin size={20} />
-                            <span>San Francisco Bay Area</span>
+                            <span>Bay Area · Silicon Valley</span>
                         </div>
 
                         <div className="about-detail">

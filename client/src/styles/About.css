@@ -1,13 +1,17 @@
 #about {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    /* align-items: center; */
     max-width: 1200px;
     width: 100%;
     margin: 0 auto;
     box-sizing: border-box;
 }
 
+.about-title {
+    /* display: flex; */
+    text-align: start;
+}
 /* Two Column Layout */
 
 .about-content {

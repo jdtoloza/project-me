@@ -17,7 +17,7 @@ function Navbar() {
     return (
         <nav className="navbar">
             <a href="#home" className="navbar-logo">
-                josh.dev
+                JDT
             </a>
 
             <div className="navbar-links">

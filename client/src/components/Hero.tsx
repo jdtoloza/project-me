@@ -42,21 +42,21 @@ function Hero() {
 
             <div className="hero-content">
 
-                <p className="eyebrow">
+                {/* <p className="eyebrow">
                     <span className="status-dot"></span>
                     Software Engineer
-                </p>
+                </p> */}
 
                 <h1>
-                    Building software.
+                    Hi, I'm
                     <br />
-                    Solving <span>problems.</span>
+                    Joshua <span>Toloza</span>
                 </h1>
 
+                <h2 className="hero-title">Application & Integration Engineer</h2>
+
                 <p className="hero-description">
-                    I'm Joshua Toloza, a developer specializing
-                    in enterprise applications, systems integration,
-                    and end-to-end engineering solutions.
+                    I'm an engineer specializing in enterprise application development, systems integration, and workflow automation. I design and build solutions that connect systems, streamline operations, and solve complex business problems.
                 </p>
 
                 <div className="hero-buttons">
