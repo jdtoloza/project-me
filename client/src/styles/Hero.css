@@ -1,18 +1,32 @@
-/* Hero Layout */
+/* ========================================
+   HERO LAYOUT
+======================================== */
 
 .hero {
+    --hero-accent: #a3e6a5;
+    --hero-text: #f0f3f0;
+    --hero-muted: #a6aea8;
+    --hero-border: #303832;
+
     min-height: 570px;
+
     display: grid;
     grid-template-columns: 1.4fr 0.8fr;
     align-items: center;
     gap: 60px;
+
     padding: 85px 0;
+
     max-width: 1200px;
     margin: 0 auto;
+
     box-sizing: border-box;
 }
 
-/* Hero Labels */
+
+/* ========================================
+   HERO LABELS
+======================================== */
 
 .eyebrow,
 .section-label,
@@ -20,29 +34,41 @@
     font-family: 'DM Mono', monospace;
     font-size: 11px;
     letter-spacing: 2px;
-    color: #a3e6a5;
+
+    color: var(--hero-accent, #a3e6a5);
 }
 
 .eyebrow {
     display: flex;
     align-items: center;
     gap: 10px;
+
     margin-bottom: 25px;
 }
 
 .status-dot {
     height: 7px;
     width: 7px;
+
     border-radius: 50%;
-    background-color: #a3e6a5;
+    background-color: var(--hero-accent, #a3e6a5);
 }
 
-/* Hero Content */
+
+/* ========================================
+   HERO CONTENT
+======================================== */
+
+.hero-content {
+    min-width: 0;
+}
 
 .hero-title {
     padding-top: 20px;
+
     letter-spacing: 2px;
-    color: #a3e6a5;
+    color: var(--hero-accent);
+
     margin-bottom: 25px;
 }
 
@@ -50,28 +76,35 @@
     font-size: clamp(44px, 6vw, 76px);
     line-height: 1.12;
     letter-spacing: -3px;
+
     margin: 0;
 }
 
 .hero h1 span {
-    color: #a3e6a5;
+    color: var(--hero-accent);
 }
 
 .hero-description {
     color: #999;
+
     font-size: 16px;
     line-height: 1.8;
+
     max-width: 540px;
     margin-top: 25px;
 }
 
-/* Hero Buttons */
+
+/* ========================================
+   HERO BUTTONS
+======================================== */
 
 .hero-buttons {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
     gap: 15px;
+
     margin-top: 35px;
 }
 
@@ -80,86 +113,278 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
+
     padding: 16px 22px;
+
     border-radius: 4px;
+
     font-size: 14px;
     text-decoration: none;
-    transition: background-color 0.25s ease,
-                border-color 0.25s ease,
-                transform 0.25s ease;
+
+    transition:
+        background-color 250ms ease,
+        border-color 250ms ease,
+        transform 250ms ease;
 }
 
 .hero-buttons .button-primary {
-    background-color: #a3e6a5;
+    background-color: var(--hero-accent);
     color: #141817;
+
     font-weight: 600;
-    border: 1px solid #a3e6a5;
+
+    border: 1px solid var(--hero-accent);
 }
 
 .hero-buttons .button-primary:hover {
     background-color: #b8efba;
+
     transform: translateY(-2px);
 }
 
 .hero-buttons .button-secondary {
     background-color: transparent;
-    color: #f0f3f0;
+    color: var(--hero-text);
+
     border: 1px solid #39413b;
 }
 
 .hero-buttons .button-secondary:hover {
-    border-color: #a3e6a5;
+    border-color: var(--hero-accent);
+
     transform: translateY(-2px);
 }
 
-/* Engineering Expertise */
+.hero-buttons a:focus-visible {
+    outline: 2px solid var(--hero-accent);
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   ENGINEERING EXPERTISE
+======================================== */
 
 .hero-expertise {
     display: flex;
     flex-direction: column;
     gap: 16px;
+
+    min-width: 0;
 }
 
+
+/* ========================================
+   EXPERTISE CARDS
+======================================== */
+
 .expertise-card {
+    --pointer-x: 50%;
+    --pointer-y: 50%;
+
+    position: relative;
+    isolation: isolate;
+
     display: flex;
     align-items: flex-start;
     gap: 18px;
+
     padding: 24px;
+
     background-color: #1b1e1b;
+
     border: 1px solid #2d332d;
     border-radius: 8px;
-    transition: transform 0.25s ease,
-                border-color 0.25s ease;
+
+    overflow: hidden;
+
+    animation: blur-to-focus 850ms ease-out backwards;
+    animation-delay: var(--entrance-delay, 0ms);
+    animation-iteration-count: 1;
+
+    transition:
+        transform 250ms ease,
+        border-color 250ms ease,
+        box-shadow 250ms ease;
 }
 
-.expertise-card:hover {
-    border-color: #a3e6a5;
-    transform: translateY(-3px);
+
+/* ========================================
+   BLUR-TO-FOCUS ENTRANCE
+======================================== */
+
+@keyframes blur-to-focus {
+
+    from {
+        opacity: 0;
+        filter: blur(7px);
+    }
+
+    to {
+        opacity: 1;
+        filter: blur(0);
+    }
+
 }
+
+
+/* ========================================
+   ONE-TIME ENTRANCE SPOTLIGHT
+======================================== */
+
+.expertise-card::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+    background: radial-gradient(
+        ellipse at center,
+        rgba(163, 230, 165, 0.25),
+        rgba(163, 230, 165, 0.08) 45%,
+        transparent 75%
+    );
+
+    opacity: 0;
+
+    animation: entrance-spotlight 850ms ease-out both;
+    animation-delay: var(--entrance-delay, 0ms);
+    animation-iteration-count: 1;
+}
+
+
+/* ========================================
+   ENTRANCE SPOTLIGHT ANIMATION
+======================================== */
+
+@keyframes entrance-spotlight {
+
+    0% {
+        opacity: 0;
+    }
+
+    40% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+
+}
+
+
+/* ========================================
+   CURSOR-FOLLOWING SPOTLIGHT
+======================================== */
+
+.expertise-card::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+    background: radial-gradient(
+        220px circle at var(--pointer-x) var(--pointer-y),
+        rgba(163, 230, 165, 0.18),
+        rgba(163, 230, 165, 0.04) 45%,
+        transparent 75%
+    );
+
+    opacity: 0;
+
+    transition: opacity 300ms ease;
+}
+
+
+/* ========================================
+   CARD HOVER INTERACTIONS
+======================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .expertise-card:hover::after {
+        opacity: 1;
+    }
+
+    .expertise-card:hover {
+        border-color: rgba(163, 230, 165, 0.65);
+
+        transform: translateY(-3px);
+
+        box-shadow:
+            0 8px 24px rgba(0, 0, 0, 0.15),
+            0 0 20px rgba(163, 230, 165, 0.04);
+    }
+
+    .expertise-card:hover .expertise-icon {
+        transform: scale(1.12);
+    }
+
+    .expertise-card:hover .expertise-info h3 {
+        color: var(--hero-accent);
+    }
+
+}
+
+
+/* ========================================
+   EXPERTISE ICON
+======================================== */
 
 .expertise-icon {
-    color: #a3e6a5;
+    color: var(--hero-accent);
+
     flex-shrink: 0;
     padding-top: 2px;
+
+    transition: transform 250ms ease;
+}
+
+
+/* ========================================
+   EXPERTISE INFORMATION
+======================================== */
+
+.expertise-info {
+    flex: 1;
+    min-width: 0;
 }
 
 .expertise-info h3 {
     font-size: 16px;
     font-weight: 600;
-    color: #f0f3f0;
+
+    color: var(--hero-text);
+
     margin: 0 0 8px;
+
+    transition: color 250ms ease;
 }
 
 .expertise-info p {
     font-size: 13px;
     color: #aaa;
     line-height: 1.6;
+
     margin: 0;
 }
 
-/* Responsive Design */
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
 
 @media (max-width: 1000px) {
+
     .hero {
         gap: 32px;
         padding: 70px 24px;
@@ -168,12 +393,16 @@
     .expertise-card {
         padding: 20px;
     }
+
 }
 
 @media (max-width: 768px) {
+
     .hero {
         grid-template-columns: 1fr;
+
         min-height: auto;
+
         padding: 60px 24px;
         gap: 40px;
     }
@@ -185,16 +414,35 @@
     .hero-description {
         max-width: 100%;
     }
+
 }
 
+
+/* ========================================
+   REDUCED MOTION ACCESSIBILITY
+======================================== */
+
 @media (prefers-reduced-motion: reduce) {
+
     .expertise-card,
+    .expertise-card::before,
+    .expertise-card::after,
+    .expertise-icon,
+    .expertise-info h3,
     .hero-buttons a {
+        animation: none;
         transition: none;
     }
 
     .expertise-card:hover,
+    .expertise-card:hover .expertise-icon,
     .hero-buttons a:hover {
         transform: none;
     }
+
+    .expertise-card::before,
+    .expertise-card::after {
+        display: none;
+    }
+
 }

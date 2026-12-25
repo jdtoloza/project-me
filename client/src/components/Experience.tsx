@@ -80,6 +80,7 @@ export default function Experience() {
             className="experience-section"
             id="experience"
             aria-labelledby="experience-heading"
+            data-scroll-reveal
         >
             <header className="experience-header">
                 <h2 id="experience-heading">

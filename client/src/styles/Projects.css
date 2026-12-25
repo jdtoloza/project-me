@@ -1,4 +1,3 @@
-
 /* ========================================
    PROJECTS SECTION
 ======================================== */
@@ -39,6 +38,7 @@
     letter-spacing: -0.025em;
 }
 
+
 /* ========================================
    PROJECT LIST CONTAINER
 ======================================== */
@@ -59,13 +59,10 @@
     min-width: 0;
     padding: 24px 26px 16px;
     margin: 0;
+
     border-radius: 5px;
     background: var(--work-surface);
 }
-
-/* .selected-work-project-card + .selected-work-project-card {
-    border-top: 1px solid var(--work-border);
-} */
 
 .selected-work-project-overview {
     display: grid;
@@ -108,6 +105,7 @@
 
 .selected-work-project-main h3 {
     color: var(--work-text);
+
     font-size: clamp(1.12rem, 2vw, 1.3rem);
     font-weight: 600;
     line-height: 1.35;
@@ -118,6 +116,7 @@
 
 .selected-work-project-description {
     color: var(--work-muted);
+
     font-size: 0.9rem;
     line-height: 1.65;
 
@@ -126,13 +125,12 @@
 
 .project-title {
     color: var(--work-text);
-    /* font-size: clamp(1.12rem, 2vw, 1.3rem); */
-    /* font-weight: 600; */
     line-height: 1.35;
     letter-spacing: -0.02em;
 
     margin: 0 0 8px;
 }
+
 
 /* ========================================
    TECHNOLOGY TAGS
@@ -157,13 +155,14 @@
     border-radius: 4px;
 
     color: #c8d2c9;
+
     font-size: 0.75rem;
     line-height: 1.4;
 }
 
 
 /* ========================================
-   ENGINEERING IMPACT
+   OPERATIONAL METRICS
 ======================================== */
 
 .selected-work-project-metric {
@@ -172,20 +171,22 @@
     align-items: baseline;
     gap: 5px 9px;
 
-    margin: 13px 0 0;
+    margin: 0 0 12px;
     padding: 0;
 }
 
 .selected-work-metric-value {
+    color: var(--work-accent);
+
     font-size: 1rem;
     font-weight: 700;
-    color: var(--work-accent);
     line-height: 1.45;
 }
 
 .selected-work-metric-label {
-    font-size: 0.82rem;
     color: var(--work-muted);
+
+    font-size: 0.82rem;
     line-height: 1.5;
 }
 
@@ -259,6 +260,7 @@
 
 .selected-work-project-case-content p {
     color: var(--work-muted);
+
     font-size: 0.88rem;
     line-height: 1.7;
 
@@ -267,12 +269,53 @@
 
 
 /* ========================================
+   CASE STUDY SECTION LABELS & ICONS
+======================================== */
+
+.selected-work-section-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-weight: 600;
+}
+
+.selected-work-section-label svg {
+    display: block;
+    flex-shrink: 0;
+
+    width: 18px;
+    height: 18px;
+
+    stroke-width: 1.8;
+}
+
+
+/* ========================================
+   ENGINEERING IMPACT DETAILS
+======================================== */
+
+.selected-work-project-case-content .selected-work-engineering-impact h4 {
+    color: var(--work-accent);
+    font-weight: 600;
+}
+
+.selected-work-project-case-content .selected-work-engineering-impact p {
+    color: var(--work-accent);
+}
+
+.selected-work-engineering-impact svg {
+    color: var(--work-accent);
+}
+
+
+/* ========================================
    ENGINEERING CONTRIBUTIONS
 ======================================== */
 
 section-label {
-  display: flex;
-  align-items: flex-start;
+    display: flex;
+    align-items: flex-start;
 }
 
 .selected-work-contributions-grid {
@@ -285,11 +328,13 @@ section-label {
     background: #131715;
     border: 1px solid var(--work-border);
     border-radius: 7px;
+
     padding: 14px;
 }
 
 .selected-work-contribution-item h5 {
     color: var(--work-text);
+
     font-size: 0.83rem;
     line-height: 1.4;
 
@@ -329,4 +374,59 @@ section-label {
     .selected-work-contributions-grid {
         grid-template-columns: minmax(0, 1fr);
     }
+}
+
+/* ========================================
+   EXPANDABLE CASE STUDY ANIMATION
+======================================== */
+
+@supports (interpolate-size: allow-keywords) and selector(details::details-content) {
+
+    .selected-work-project-case-study {
+        interpolate-size: allow-keywords;
+    }
+
+    .selected-work-project-case-study::details-content {
+        block-size: 0;
+        opacity: 0;
+        overflow: clip;
+
+        transition:
+            block-size 350ms ease,
+            opacity 250ms ease,
+            content-visibility 350ms allow-discrete;
+    }
+
+    .selected-work-project-case-study[open]::details-content {
+        block-size: auto;
+        opacity: 1;
+    }
+
+}
+
+
+/* ========================================
+   VIEW DETAILS HOVER ANIMATION
+======================================== */
+
+.selected-work-project-case-study summary {
+    transition: color 200ms ease;
+}
+
+.selected-work-project-case-study summary:hover {
+    color: #d0f5d1;
+}
+
+
+/* ========================================
+   REDUCED MOTION ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .selected-work-project-case-study::details-content,
+    .selected-work-project-case-study summary {
+        transition: none;
+    }
+
 }

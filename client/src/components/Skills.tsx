@@ -65,6 +65,7 @@ export default function Skills() {
             id="skills"
             className="section skills-section"
             aria-labelledby="skills-title"
+            data-scroll-reveal
         >
 
             <header className="skills-header">

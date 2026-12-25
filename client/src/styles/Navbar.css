@@ -115,3 +115,134 @@
     }
 
 }
+
+
+/* ========================================
+   NAVBAR INTERACTIVITY
+======================================== */
+
+.navbar-link {
+    position: relative;
+
+    transition: color 200ms ease;
+}
+
+
+/* ========================================
+   ANIMATED NAVIGATION UNDERLINE
+======================================== */
+
+.navbar-links .navbar-link::after {
+    content: "";
+
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: #a3e6a5;
+    border-radius: 2px;
+
+    transform: scaleX(0);
+    transform-origin: left;
+
+    transition: transform 250ms ease;
+}
+
+
+/* ========================================
+   NAVIGATION HOVER STATES
+======================================== */
+
+.navbar-links .navbar-link:hover {
+    color: #a3e6a5;
+}
+
+.navbar-links .navbar-link:hover::after {
+    transform: scaleX(1);
+}
+
+
+/* ========================================
+   ACTIVE SECTION
+======================================== */
+
+.navbar-links .navbar-link.active {
+    color: #a3e6a5;
+}
+
+.navbar-links .navbar-link.active::after {
+    transform: scaleX(1);
+}
+
+
+/* ========================================
+   BRAND INTERACTIONS
+======================================== */
+
+.navbar-logo {
+    transition:
+        color 200ms ease,
+        opacity 200ms ease;
+}
+
+.navbar-logo:hover {
+    color: #a3e6a5;
+    opacity: 0.85;
+}
+
+.navbar-email {
+    transition: color 200ms ease;
+}
+
+.navbar-email:hover {
+    color: #a3e6a5;
+}
+
+
+/* ========================================
+   KEYBOARD ACCESSIBILITY
+======================================== */
+
+.navbar a:focus-visible {
+    outline: 2px solid #a3e6a5;
+    outline-offset: 5px;
+    border-radius: 3px;
+}
+
+
+/* ========================================
+   SMOOTH SCROLLING
+======================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+#about,
+#projects,
+#experience {
+    scroll-margin-top: 80px;
+}
+
+
+/* ========================================
+   REDUCED MOTION ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .navbar-link,
+    .navbar-links .navbar-link::after,
+    .navbar-logo,
+    .navbar-email {
+        transition: none;
+    }
+
+}

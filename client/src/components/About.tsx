@@ -34,7 +34,9 @@ function About() {
         <section 
             id="about"
             className="section"
-            aria-labelledby="about-title">
+            aria-labelledby="about-title"
+            data-scroll-reveal
+            >
 
             {/* <p className="section-label">01 / ABOUT ME</p> */}
 

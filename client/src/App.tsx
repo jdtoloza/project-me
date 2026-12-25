@@ -7,8 +7,15 @@ import About from "./components/About";
 import TechMarquee from "./components/TechMarquee";
 import Experience from "./components/Experience";
 import Skills from "./components/Skills";
+import useScrollReveal from "./hooks/useScrollReveal";
+import "./styles/ScrollReveal.css";
+
 
 function App() {
+
+  useScrollReveal();
+
+  
   return (
     
     <main>

@@ -1,5 +1,5 @@
-
 import type { ReactNode } from "react";
+import { TrendingUp, CodeXml } from "lucide-react";
 import "../styles/Projects.css";
 
 interface Contribution {
@@ -13,7 +13,6 @@ interface Project {
     category: string;
     icon: string;
     description: string;
-    overview: string;
     metric: string;
     metricLabel: string;
     impact: string;
@@ -29,10 +28,7 @@ const projects: Project[] = [
         icon: "badge",
 
         description:
-            "Enterprise badge management application built on a relational data architecture, integrating HID hardware with automated credential processing and inventory synchronization.",
-
-        overview:
-            "Architected and developed a custom enterprise badge management application within Quickbase Code Pages using modular MVC architecture. Consolidated a fragmented, multi-page manual process into a single scan-driven workflow.",
+            "Architected a modular badge management application within Quickbase, combining MVC architecture, hardware integration, relational data modeling, and automated credential processing.",
 
         metric: "90% reduction in badge processing time",
         metricLabel: "5 minutes → 30 seconds",
@@ -90,10 +86,7 @@ const projects: Project[] = [
         icon: "shield",
 
         description:
-            "Enterprise access management system integrating Quickbase, Slack, Outlook, and badge issuance workflows to automate approval routing and maintain record-level traceability.",
-
-        overview:
-            "Designed and implemented an enterprise access management system that centralizes restricted-area access requests, automates approval workflows, and integrates approved requests with the badge issuance platform.",
+            "Designed and developed a centralized restricted-access management application integrating Quickbase, Slack, Outlook, and badge issuance systems to automate approval workflows and maintain end-to-end audit traceability.",
 
         metric: "2 - 5 Days → Within 24 hrs",
         metricLabel: "Access approval turnaround",
@@ -151,16 +144,13 @@ const projects: Project[] = [
         icon: "dashboard",
 
         description:
-            "AI-assisted reporting workflow that aggregates operational communications and generates interactive executive dashboards.",
-
-        overview:
-            "Designed and developed an AI-powered reporting solution that aggregates unstructured operational data from enterprise communication channels, leverages large language models to extract insights, and generates interactive dashboards.",
+            "Developed an AI-powered reporting solution using Claude, integrating cross-source data analysis, contextual knowledge, custom AI skills, and prompt engineering to generate interactive HTML dashboards for senior leadership.",
 
         metric: "1 Week → 20 Minutes",
-        metricLabel: "Operational reporting turnaround",
+        metricLabel: "Executive reporting process",
 
         impact:
-            "Transformed a fragmented, week-long reporting process involving multiple personnel into a centralized AI-assisted workflow capable of generating interactive dashboards in approximately 20 minutes.",
+            "Transformed a week-long executive reporting process requiring an entire team into a streamlined 20-minute AI-assisted workflow executable by 1–2 personnel, significantly reducing operational workload and resource requirements.",
 
         contributions: [
             {
@@ -211,10 +201,7 @@ const projects: Project[] = [
         icon: "database",
 
         description:
-            "Centralized asset data architecture with automated cross-platform synchronization, standardized records, and reduced manual data entry.",
-
-        overview:
-            "Consolidated asset records from three disparate data sources into a centralized relational database and developed automated synchronization workflows across enterprise platforms.",
+            "Established a centralized source of truth for enterprise asset data through relational database architecture, standardized data models, and automated cross-platform synchronization.",
 
         metric: "1,000+",
         metricLabel: "Asset records centralized",
@@ -261,10 +248,7 @@ const projects: Project[] = [
         icon: "users",
 
         description:
-            "Automated employee location assignments using centralized employee records, enterprise APIs, and dynamic site-code mapping.",
-
-        overview:
-            "Developed an enterprise provisioning integration that dynamically assigns employees to their respective locations within a visitor management platform.",
+            "Designed and implemented cross-platform provisioning integrations supporting 30,000+ employees, automating account creation, role assignments, and location-based access.",
 
         metric: "30,000+",
         metricLabel: "Employees supported",
@@ -308,9 +292,6 @@ const projects: Project[] = [
 
         description:
             "Full-stack travel planning application combining interactive maps, user preferences, geolocation, and AI-generated itinerary recommendations.",
-
-        overview:
-            "Collaborated on a full-stack travel planning application that generates personalized itineraries based on user-selected destinations, dates, interests, and activity preferences.",
 
         metric: "React + Flask",
         metricLabel: "Full-stack application",
@@ -357,6 +338,7 @@ const projects: Project[] = [
         ]
     }
 ];
+
 
 // PROJECT ICONS
 
@@ -424,6 +406,8 @@ function ProjectIcon({ name }: { name: string }) {
 
 // REUSABLE PROJECT CARD
 
+// REUSABLE PROJECT CARD
+
 function ProjectCard({ project }: { project: Project }) {
     return (
         <article
@@ -442,9 +426,25 @@ function ProjectCard({ project }: { project: Project }) {
 
                 <div className="selected-work-project-main">
 
+                    {/* Project Title */}
+
                     <h3 id={`project-title-${project.number}`}>
                         {project.title}
                     </h3>
+
+                    {/* Operational Metrics */}
+
+                    <div className="selected-work-project-metric">
+                        <strong className="selected-work-metric-value">
+                            {project.metric}
+                        </strong>
+
+                        <span className="selected-work-metric-label">
+                            {project.metricLabel}
+                        </span>
+                    </div>
+
+                    {/* Project Description */}
 
                     <p className="selected-work-project-description">
                         {project.description}
@@ -460,20 +460,6 @@ function ProjectCard({ project }: { project: Project }) {
                         ))}
                     </ul>
 
-                    {/* Engineering Impact */}
-
-                    <div className="selected-work-project-metric">
-
-                        <strong className="selected-work-metric-value">
-                            {project.metric}
-                        </strong>
-
-                        <span className="selected-work-metric-label">
-                            {project.metricLabel}
-                        </span>
-
-                    </div>
-
                 </div>
 
             </div>
@@ -486,13 +472,27 @@ function ProjectCard({ project }: { project: Project }) {
 
                 <div className="selected-work-project-case-content">
 
-                    <div>
-                        <h4>Project Overview</h4>
-                        <p>{project.overview}</p>
+                    {/* Engineering Impact */}
+
+                    <div className="selected-work-engineering-impact">
+
+                        <h4 className="selected-work-section-label">
+                            <TrendingUp size={18} aria-hidden="true" />
+                            Engineering Impact
+                        </h4>
+
+                        <p>{project.impact}</p>
+
                     </div>
 
+                    {/* Engineering Contributions */}
+
                     <div>
-                        <h4>Engineering Contributions</h4>
+
+                        <h4 className="selected-work-section-label">
+                            <CodeXml size={18} aria-hidden="true" />
+                            Engineering Contributions
+                        </h4>
 
                         <div className="selected-work-contributions-grid">
 
@@ -507,11 +507,7 @@ function ProjectCard({ project }: { project: Project }) {
                             ))}
 
                         </div>
-                    </div>
 
-                    <div>
-                        <h4>Engineering Impact</h4>
-                        <p>{project.impact}</p>
                     </div>
 
                 </div>
@@ -531,24 +527,22 @@ export default function Projects() {
             id="projects"
             className="section projects-section"
             aria-labelledby="projects-title"
+            data-scroll-reveal
         >
 
             <header className="selected-work-projects-heading">
-
-               <h2 id="projects-title">
+                <h2 id="projects-title">
                     Projects
                 </h2>
             </header>
 
             <div className="selected-work-projects-grid">
-
                 {projects.map((project) => (
                     <ProjectCard
                         key={project.number}
                         project={project}
                     />
                 ))}
-
             </div>
 
         </section>
