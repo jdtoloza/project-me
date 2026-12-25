@@ -43,15 +43,19 @@ const experience: ExperienceEntry[] = [
 
         technologies: [
             "JavaScript",
-            "HTML",
-            "CSS",
+            "TypeScript",
+            "Python",
+            "SQL",
+            "HTML / SCSS",
             "REST APIs",
             "Quickbase",
             "Workato",
             "Webhooks",
             "JSON/XML",
             "Relational Data Modeling",
-            "Claude",
+            "LLM / AI Integration",
+            "MCP Tools",
+            "Service Now"
         ],
     },
     // {
