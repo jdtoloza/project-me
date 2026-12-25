@@ -37,16 +37,16 @@ function Hero() {
                 <h3>Full-Stack Development</h3>
                 <div className="card-divider"></div>
                 <div className="focus-item">
-                    <span>01</span> Application Architecture
+                    <span>01</span> Application Development
                 </div>
                 <div className="focus-item">
-                    <span>02</span> Backend Development
+                    <span>02</span> API & Systems Integration
                 </div>
                 <div className="focus-item">
-                    <span>03</span> API Integrations
+                    <span>03</span> Software Architecture
                 </div>
                 <div className="focus-item">
-                    <span>04</span> Systems Engineering
+                    <span>04</span> Workflow Automation
                 </div>
             </div>
         </section>
