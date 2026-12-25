@@ -535,13 +535,9 @@ export default function Projects() {
 
             <header className="selected-work-projects-heading">
 
-                <p className="section-label">
+               <h2 id="projects-title">
                     Projects
-                </p>
-
-                <h2 id="projects-title">
                 </h2>
-
             </header>
 
             <div className="selected-work-projects-grid">

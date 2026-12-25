@@ -8,6 +8,9 @@
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   scroll-behavior: smooth;
+  box-sizing: border-box;
+  margin:0 0;
+  padding: 0 0;
 }
 
 
@@ -29,6 +32,24 @@ main {
   padding: 0 55px;
 }
 
+
+/* ========================================
+   SHARED SECTION HEADER
+======================================== */
+
+.section-heading {
+    margin: 0 0 1.75rem;
+    padding-left: 0.85rem;
+
+    border-left: 3px solid #a3e6a5;
+
+    color: #edf3ee;
+    text-align: left;
+
+    font-size: clamp(1.65rem, 3vw, 2.25rem);
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+}
 
 
 .button-primary,
@@ -99,13 +120,13 @@ main {
 /* Sections */
 
 .section {
-  padding: 85px 0px;
-  margin: 50px 0px;
+  padding: 20px 0px;
+  margin: 20px 0px;
   /* border-top: 1px solid #292b29; */
 }
 
 .section-label {
-  margin-bottom: 20px;
+  /* margin-bottom: 20px; */
   text-align:left;
   /* align-self: flex-start; */
 }
@@ -145,6 +166,7 @@ main {
 footer {
   border-top: 1px solid #292b29;
   padding: 85px 0 25px;
+  width: 100%;
 }
 
 footer > p:not(.section-label) {

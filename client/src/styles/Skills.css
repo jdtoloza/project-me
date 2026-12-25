@@ -1,0 +1,177 @@
+/* ========================================
+   SKILLS SECTION
+======================================== */
+
+.skills-section {
+    --skills-accent: #a3e6a5;
+    --skills-text: #edf3ee;
+    --skills-muted: #b5bdb7;
+    --skills-surface: #1b201c;
+    --skills-border: #303832;
+
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    /* padding-block: clamp(3rem, 6vw, 5rem); */
+
+    color: var(--skills-text);
+    scroll-margin-top: 80px;
+}
+
+.skills-section,
+.skills-section * {
+    box-sizing: border-box;
+}
+
+
+/* ========================================
+   SECTION HEADER
+======================================== */
+
+.skills-header {
+    margin: 0 0 1.75rem;
+}
+
+.skills-header h2 {
+    margin: 0;
+    padding-left: 0.85rem;
+
+    border-left: 3px solid var(--skills-accent);
+
+    color: var(--skills-text);
+    text-align: left;
+
+    font-size: clamp(1.65rem, 3vw, 2.25rem);
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+}
+
+
+/* ========================================
+   SKILLS CONTENT
+======================================== */
+
+.skills-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 2.5rem;
+    padding: 1.5rem 0;
+}
+
+.skills-description {
+    max-width: 720px;
+    margin: 0;
+
+    color: var(--skills-muted);
+    text-align: center;
+
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   SKILLS LIST
+======================================== */
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+
+    width: 100%;
+    max-width: 1050px;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+
+/* ========================================
+   INDIVIDUAL SKILL TAGS
+======================================== */
+
+.skill-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 20px;
+
+    background: var(--skills-surface);
+    border: 1px solid var(--skills-border);
+    border-radius: 999px;
+
+    color: var(--skills-muted);
+
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: center;
+
+    transition:
+        color 0.2s ease,
+        border-color 0.2s ease,
+        background-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.skill-tag:hover {
+    color: var(--skills-accent);
+
+    background: #28372b;
+    border-color: var(--skills-accent);
+
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 600px) {
+
+    .skills-content {
+        gap: 1.75rem;
+        padding: 0.5rem 0;
+    }
+
+    .skills-description {
+        font-size: 0.9rem;
+    }
+
+    .skills-list {
+        gap: 8px;
+    }
+
+    .skill-tag {
+        padding: 9px 14px;
+        font-size: 0.8rem;
+    }
+
+}
+
+
+/* ========================================
+   REDUCED MOTION ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .skill-tag {
+        transition: none;
+    }
+
+    .skill-tag:hover {
+        transform: none;
+    }
+
+}

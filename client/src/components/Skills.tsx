@@ -1,71 +1,95 @@
-function Skills() {
+import "../styles/Skills.css";
+
+const skills: string[] = [
+
+    // Programming Languages
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "Java",
+    "PHP",
+    "SQL",
+    "HTML / CSS",
+
+    // Application Development
+    "React",
+    "Node.js",
+    "Express.js",
+    "Flask",
+    "Bootstrap",
+    "Tailwind",
+    "SASS / SCSS",
+
+    // Integration & Automation
+    "REST APIs",
+    "Webhooks",
+    "JSON / XML",
+    "Data Transformation",
+    "Workato",
+    "Quickbase",
+    "Automation",
+
+    // Systems Administration
+    "Identity & Access Management",
+    "System Administration",
+    "System Migration",
+    "Hardware Integration",
+
+    // Software Engineering
+    "MVC Architecture",
+    "Microservices",
+    "Relational Data Modeling",
+    "Object Oriented Programming",
+    "System Architecture",
+
+    // Development Tools
+    "Git / GitHub",
+    "Postman",
+    "Docker",
+    "Vite",
+
+    // AI Integration
+    "LLM / AI Integration",
+    "MCP Tools",
+
+    //Other Skills
+    "Figma",
+    "Bash",
+    "PowerShell",
+    "Linux"
+];
+
+export default function Skills() {
     return (
-        <section id="skills" className="section">
-  <p className="section-label">02 / TECHNICAL SKILLS</p>
-  <h2>My Toolkit</h2>
+        <section
+            id="skills"
+            className="section skills-section"
+            aria-labelledby="skills-title"
+        >
 
-  <div className="skills-grid">
+            <header className="skills-header">
+                <h2 id="skills-title">
+                    Technical Skills
+                </h2>
+            </header>
 
-    <div className="skill-group">
-      <h3>Programming Languages</h3>
-      <p>
-        JavaScript &middot; TypeScript &middot; Python
-        &middot; Java &middot; SQL
-      </p>
-    </div>
+            <div className="skills-content">
 
-    <div className="skill-group">
-      <h3>Frontend Development</h3>
-      <p>
-        React &middot; HTML5 &middot; CSS3
-        &middot; Bootstrap &middot; DOM Manipulation
-        &middot; Responsive Design
-      </p>
-    </div>
+                <ul className="skills-list">
 
-    <div className="skill-group">
-      <h3>Backend & Data</h3>
-      <p>
-        Node.js &middot; Express.js &middot; Flask
-        &middot; REST APIs &middot; CRUD Operations
-        &middot; Relational Data Modeling
-      </p>
-    </div>
+                    {skills.map((skill) => (
+                        <li
+                            className="skill-tag"
+                            key={skill}
+                        >
+                            {skill}
+                        </li>
+                    ))}
 
-    <div className="skill-group">
-      <h3>Software Engineering</h3>
-      <p>
-        MVC Architecture &middot; Modular Application Design
-        &middot; Object-Oriented Programming
-        &middot; Asynchronous Programming
-        &middot; Event-Driven Programming
-        &middot; Data Validation
-      </p>
-    </div>
+                </ul>
 
-    <div className="skill-group">
-      <h3>Integration & Automation</h3>
-      <p>
-        API Integration &middot; Workflow Orchestration
-        &middot; Data Transformation
-        &middot; Hardware-Software Integration
-        &middot; JSON &middot; XML
-      </p>
-    </div>
+            </div>
 
-    <div className="skill-group">
-      <h3>Platforms & Developer Tools</h3>
-      <p>
-        Git &middot; GitHub &middot; Postman
-        &middot; VS Code &middot; Docker
-        &middot; Vite &middot; Quickbase
-        &middot; Workato
-      </p>
-    </div>
-
-  </div>
-</section>
-    )
-};
-
-export default Skills
+        </section>
+    );
+}

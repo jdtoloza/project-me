@@ -21,7 +21,23 @@
    SECTION HEADER
 ======================================== */
 
+.selected-work-projects-heading {
+    margin: 0 0 1.75rem;
+}
 
+.selected-work-projects-heading h2 {
+    margin: 0;
+    padding-left: 0.85rem;
+
+    border-left: 3px solid var(--work-accent);
+
+    color: var(--work-text);
+    text-align: left;
+
+    font-size: clamp(1.65rem, 3vw, 2.25rem);
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+}
 
 /* ========================================
    PROJECT LIST CONTAINER
@@ -108,6 +124,15 @@
     margin: 0 0 12px;
 }
 
+.project-title {
+    color: var(--work-text);
+    /* font-size: clamp(1.12rem, 2vw, 1.3rem); */
+    /* font-weight: 600; */
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+
+    margin: 0 0 8px;
+}
 
 /* ========================================
    TECHNOLOGY TAGS

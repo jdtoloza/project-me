@@ -5,6 +5,8 @@ import Hero from "./components/Hero";
 import Projects from "./components/Projects";
 import About from "./components/About";
 import TechMarquee from "./components/TechMarquee";
+import Experience from "./components/Experience";
+import Skills from "./components/Skills";
 
 function App() {
   return (
@@ -15,9 +17,10 @@ function App() {
       <Hero />
       <TechMarquee />
       <About />
-      {/* <Skills /> */}
+      <Skills />
       <Projects />
-
+      <Experience />
+      
       </>
 
       
@@ -60,8 +63,8 @@ function App() {
         </div>
       </section> */}
 
-      <footer id="contact">
-        <p className="section-label">05 / GET IN TOUCH</p>
+      {/* <footer id="contact">
+        <p className="section-label">GET IN TOUCH</p>
         <h2>Have a project in mind?</h2>
       
 
@@ -78,7 +81,7 @@ function App() {
             GitHub ↗
           </a>
         </div>
-      </footer>
+      </footer> */}
     </main>
   )
 }

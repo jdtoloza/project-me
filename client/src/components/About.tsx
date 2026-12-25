@@ -31,11 +31,16 @@ const metrics = [
 
 function About() {
     return (
-        <section id="about" className="section">
+        <section 
+            id="about"
+            className="section"
+            aria-labelledby="about-title">
 
             {/* <p className="section-label">01 / ABOUT ME</p> */}
 
-            <h2 className="about-title">About Me</h2>
+            <header className="about-header">
+                <h2 id="about-title">About Me</h2>
+            </header>
 
             <div className="about-content">
 
@@ -44,7 +49,7 @@ function About() {
                 <div className="about-description">
 
                     <p>
-                        Since 2023, I've been independently designing and developing enterprise applications, integrating systems, and automating business processes that support global operations.
+                        Since 2023, I've been designing and developing enterprise applications, integrating systems, and automating business processes that support global operations.
                     </p>
 
                     <p>
