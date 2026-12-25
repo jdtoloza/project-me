@@ -5,6 +5,7 @@ import Hero from "./components/Hero";
 import Projects from "./components/Projects";
 import About from "./components/About";
 import Skills from "./components/Skills";
+import TechMarquee from "./components/TechMarquee";
 
 function App() {
   return (
@@ -13,15 +14,16 @@ function App() {
       <>
       <Navbar/>
       <Hero />
+      <TechMarquee />
       <About />
-      <Skills />
+      {/* <Skills /> */}
       <Projects />
 
       </>
 
       
 
-      <section id="experience" className="section">
+      {/* <section id="experience" className="section">
         <p className="section-label">04 / EXPERIENCE & EDUCATION</p>
         <h2>My background.</h2>
 
@@ -57,7 +59,7 @@ function App() {
           </div>
           <p>Undergraduate degree in Kinesiology.</p>
         </div>
-      </section>
+      </section> */}
 
       <footer id="contact">
         <p className="section-label">05 / GET IN TOUCH</p>

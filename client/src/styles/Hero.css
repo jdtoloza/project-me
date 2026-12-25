@@ -1,0 +1,193 @@
+/* Hero Layout */
+
+.hero {
+    min-height: 570px;
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    align-items: center;
+    gap: 60px;
+    padding: 85px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+/* Hero Labels */
+
+.eyebrow,
+.section-label,
+.card-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #a3e6a5;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.status-dot {
+    height: 7px;
+    width: 7px;
+    border-radius: 50%;
+    background-color: #a3e6a5;
+}
+
+/* Hero Content */
+
+.hero h1 {
+    font-size: clamp(44px, 6vw, 76px);
+    line-height: 1.12;
+    letter-spacing: -3px;
+    margin: 0;
+}
+
+.hero h1 span {
+    color: #a3e6a5;
+}
+
+.hero-description {
+    color: #999;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 540px;
+    margin-top: 25px;
+}
+
+/* Hero Buttons */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.hero-buttons .button-primary,
+.hero-buttons .button-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 22px;
+    border-radius: 4px;
+    font-size: 14px;
+    text-decoration: none;
+    transition: background-color 0.25s ease,
+                border-color 0.25s ease,
+                transform 0.25s ease;
+}
+
+.hero-buttons .button-primary {
+    background-color: #a3e6a5;
+    color: #141817;
+    font-weight: 600;
+    border: 1px solid #a3e6a5;
+}
+
+.hero-buttons .button-primary:hover {
+    background-color: #b8efba;
+    transform: translateY(-2px);
+}
+
+.hero-buttons .button-secondary {
+    background-color: transparent;
+    color: #f0f3f0;
+    border: 1px solid #39413b;
+}
+
+.hero-buttons .button-secondary:hover {
+    border-color: #a3e6a5;
+    transform: translateY(-2px);
+}
+
+/* Engineering Expertise */
+
+.hero-expertise {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.expertise-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 24px;
+    background-color: #1b1e1b;
+    border: 1px solid #2d332d;
+    border-radius: 8px;
+    transition: transform 0.25s ease,
+                border-color 0.25s ease;
+}
+
+.expertise-card:hover {
+    border-color: #a3e6a5;
+    transform: translateY(-3px);
+}
+
+.expertise-icon {
+    color: #a3e6a5;
+    flex-shrink: 0;
+    padding-top: 2px;
+}
+
+.expertise-info h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #f0f3f0;
+    margin: 0 0 8px;
+}
+
+.expertise-info p {
+    font-size: 13px;
+    color: #aaa;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1000px) {
+    .hero {
+        gap: 32px;
+        padding: 70px 24px;
+    }
+
+    .expertise-card {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: 60px 24px;
+        gap: 40px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .hero-description {
+        max-width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .expertise-card,
+    .hero-buttons a {
+        transition: none;
+    }
+
+    .expertise-card:hover,
+    .hero-buttons a:hover {
+        transform: none;
+    }
+}

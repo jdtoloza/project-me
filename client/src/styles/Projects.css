@@ -1,188 +1,307 @@
 
-/* Project Layout */
+/* ========================================
+   PROJECTS SECTION
+======================================== */
 
-.projects-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 32px;
-  width: 100%;
-  margin-top: 32px;
+.projects-section {
+    --work-accent: #a3e6a5;
+    --work-text: #edf3ee;
+    --work-muted: #a6aea8;
+    --work-surface: #1b201c;
+    --work-border: #303832;
+
+    max-width: 1200px;
+    margin-inline: auto;
+    scroll-margin-top: 80px;
+    padding: 0 30px;
 }
 
-/* Project Card */
 
-.projects-grid .project-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  gap: 28px;
-  width: 100%;
-  min-height: 0;
-  height: auto;
-  box-sizing: border-box;
-  padding: 36px;
-  background: #171c18;
-  border: 1px solid #2a332c;
-  border-radius: 16px;
-  text-align: left;
-  transition: border-color 0.2s ease;
-}
+/* ========================================
+   SECTION HEADER
+======================================== */
 
-.project-card:hover {
-  border-color: #526b55;
-}
 
-/* Project Header */
 
-.project-header {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
+/* ========================================
+   PROJECT LIST CONTAINER
+======================================== */
 
-.project-card .project-number {
-  color: #83d990;
-  font-family: monospace;
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  margin: 0;
-}
-
-.project-card h3 {
-  font-size: clamp(1.5rem, 3vw, 2rem);
-  font-weight: 600;
-  letter-spacing: -0.035em;
-  line-height: 1.25;
-  color: #f0f3f0;
-  margin: 0;
-}
-
-.project-card .project-description {
-  color: #a0aba2;
-  font-size: 0.95rem;
-  line-height: 1.8;
-  margin: 0;
-}
-
-/* Project Impact */
-
-.project-card .project-impact {
-  display: flex;
-  align-items: center;
-  gap: 32px;
-  padding: 24px;
-  margin: 0;
-  background: #1d2a20;
-  border: 1px solid #304635;
-  border-radius: 10px;
-}
-
-.project-metric {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  flex-shrink: 0;
-}
-
-.metric-value {
-  color: #83d990;
-  font-size: 2.5rem;
-  font-weight: 700;
-  letter-spacing: -0.05em;
-  line-height: 1.1;
-}
-
-.metric-label {
-  color: #a0aba2;
-  font-size: 0.8rem;
-}
-
-.project-card .impact-description {
-  color: #d2ded4;
-  font-size: 0.95rem;
-  line-height: 1.6;
-  margin: 0;
-}
-
-/* Engineering Contributions */
-
-.project-contributions {
-  margin: 0;
-}
-
-.project-contributions h4 {
-  color: #83d990;
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  margin: 0 0 24px;
-}
-
-.contributions-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
-}
-
-.contribution-item {
-  padding-left: 16px;
-  border-left: 2px solid #344b38;
-}
-
-.contribution-item h5 {
-  color: #e4ebe5;
-  font-size: 1rem;
-  font-weight: 600;
-  margin: 0 0 8px;
-}
-
-.project-card .contribution-item p {
-  color: #a0aba2;
-  font-size: 0.875rem;
-  line-height: 1.7;
-  margin: 0;
-}
-
-/* Technology Stack */
-
-.project-card .project-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  padding-top: 24px;
-  margin: 0;
-  border-top: 1px solid #2a332c;
-}
-
-.project-tags span {
-  padding: 6px 12px;
-  background: #222e24;
-  border: 1px solid #304635;
-  border-radius: 6px;
-  color: #83d990;
-  font-family: monospace;
-  font-size: 0.75rem;
-}
-
-/* Responsive Layout */
-
-@media (max-width: 768px) {
-  .projects-grid .project-card {
-    padding: 24px;
-    gap: 24px;
-  }
-
-  .contributions-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .project-card .project-impact {
+.selected-work-projects-grid {
+    display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    gap: 20px;
+    overflow: hidden;
+}
+
+
+/* ========================================
+   INDIVIDUAL PROJECT
+======================================== */
+
+.selected-work-project-card {
+    min-width: 0;
+    padding: 24px 26px 16px;
+    margin: 0;
+    border-radius: 5px;
+    background: var(--work-surface);
+}
+
+/* .selected-work-project-card + .selected-work-project-card {
+    border-top: 1px solid var(--work-border);
+} */
+
+.selected-work-project-overview {
+    display: grid;
+    grid-template-columns: 46px minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+}
+
+
+/* ========================================
+   PROJECT ICON
+======================================== */
+
+.selected-work-project-icon {
+    display: grid;
+    place-items: center;
+
+    width: 46px;
+    height: 46px;
+
+    background: #28372b;
+    color: var(--work-accent);
+    border-radius: 8px;
+}
+
+.selected-work-project-icon svg {
+    display: block;
+    width: 24px;
+    height: 24px;
+}
+
+
+/* ========================================
+   PROJECT INFORMATION
+======================================== */
+
+.selected-work-project-main {
+    min-width: 0;
+}
+
+.selected-work-project-main h3 {
+    color: var(--work-text);
+    font-size: clamp(1.12rem, 2vw, 1.3rem);
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+
+    margin: 0 0 8px;
+}
+
+.selected-work-project-description {
+    color: var(--work-muted);
+    font-size: 0.9rem;
+    line-height: 1.65;
+
+    margin: 0 0 12px;
+}
+
+
+/* ========================================
+   TECHNOLOGY TAGS
+======================================== */
+
+.selected-work-project-tags {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.selected-work-project-tags li {
+    padding: 4px 8px;
+
+    border: 1px solid var(--work-border);
+    background: #131715;
+    border-radius: 4px;
+
+    color: #c8d2c9;
+    font-size: 0.75rem;
+    line-height: 1.4;
+}
+
+
+/* ========================================
+   ENGINEERING IMPACT
+======================================== */
+
+.selected-work-project-metric {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 5px 9px;
+
+    margin: 13px 0 0;
+    padding: 0;
+}
+
+.selected-work-metric-value {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--work-accent);
+    line-height: 1.45;
+}
+
+.selected-work-metric-label {
+    font-size: 0.82rem;
+    color: var(--work-muted);
+    line-height: 1.5;
+}
+
+
+/* ========================================
+   EXPANDABLE CASE STUDY
+======================================== */
+
+.selected-work-project-case-study {
+    padding-left: 62px;
+    margin: 5px 0 0;
+}
+
+.selected-work-project-case-study summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    min-height: 32px;
+
+    color: var(--work-accent);
+    font-size: 0.79rem;
+
+    cursor: pointer;
+    list-style: none;
+}
+
+.selected-work-project-case-study summary::-webkit-details-marker {
+    display: none;
+}
+
+.selected-work-project-case-study summary::after {
+    content: "+";
+    font-size: 1rem;
+}
+
+.selected-work-project-case-study[open] summary::after {
+    content: "−";
+}
+
+.selected-work-project-case-study summary:hover {
+    text-decoration: underline;
+}
+
+.selected-work-project-case-study summary:focus-visible {
+    outline: 2px solid var(--work-accent);
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   CASE STUDY CONTENT
+======================================== */
+
+.selected-work-project-case-content {
+    display: grid;
+    gap: 20px;
+
+    border-top: 1px solid var(--work-border);
+
+    margin-top: 9px;
+    padding: 20px 0 7px;
+}
+
+.selected-work-project-case-content h4 {
+    color: var(--work-text);
+    font-size: 0.95rem;
+
+    margin: 0 0 9px;
+}
+
+.selected-work-project-case-content p {
+    color: var(--work-muted);
+    font-size: 0.88rem;
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+
+/* ========================================
+   ENGINEERING CONTRIBUTIONS
+======================================== */
+
+section-label {
+  display: flex;
+  align-items: flex-start;
+}
+
+.selected-work-contributions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
-  }
+}
+
+.selected-work-contribution-item {
+    background: #131715;
+    border: 1px solid var(--work-border);
+    border-radius: 7px;
+    padding: 14px;
+}
+
+.selected-work-contribution-item h5 {
+    color: var(--work-text);
+    font-size: 0.83rem;
+    line-height: 1.4;
+
+    margin: 0 0 7px;
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 600px) {
+
+    .selected-work-project-card {
+        padding: 20px 16px 14px;
+    }
+
+    .selected-work-project-overview {
+        grid-template-columns: 38px minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .selected-work-project-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .selected-work-project-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .selected-work-project-case-study {
+        padding-left: 50px;
+    }
+
+    .selected-work-contributions-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
 }

@@ -3,9 +3,13 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 20px 7%;
+  padding: 20px 30px;
   background: var(--color-background);
   border-bottom: 1px solid var(--color-border);
+  max-width: 1200px;
+  width: 100%;
+
+  /* justify-self: center; */
 }
 
 .navbar-logo {
